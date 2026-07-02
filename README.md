@@ -91,12 +91,6 @@ Designed an interactive dashboard featuring:
 
 ---
 
-## 📷 Dashboard Preview
-
-> Add a screenshot here (dashboard.png)
-
----
-
 ## 💡 Key Insights
 - Men Shoes generated the highest YTD sales.
 - Sales peaked during September, November, and December.
